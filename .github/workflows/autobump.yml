@@ -2,14 +2,7 @@
 name: brew bump
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - .github/workflows/autobump.yml
-  schedule:
-    # Every day at 1:30 UTC
-    - cron: 30 1 * * *
+  workflow_dispatch:
 
 permissions: {}
 
